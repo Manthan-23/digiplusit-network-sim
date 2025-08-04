@@ -1,0 +1,5 @@
+**/node_modules
+network-sim/node_modules
+
+network-sim-backend/node_modules
+
